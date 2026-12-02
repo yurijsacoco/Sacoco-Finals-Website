@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home – LEAF Libraries</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hd">
+      <div class="w top">
+        <div style="display: flex; align-items: center; gap: 12px">
+          <a
+            href="index.html"
+            aria-label="LEAF Libraries home (logo mark)"
+            style="display: block; flex: none; line-height: 0"
+            ><img
+              src="assets/logo-mark.jpg"
+              alt=""
+              width="96"
+              height="53"
+              style="
+                flex: none;
+                width: 70px;
+                height: 47px;
+                object-fit: cover;
+                object-position: 48.2759% 49.6897%;
+                object-view-box: inset(17.1548% 26.7857% 17.369% 25%);
+              " /></a
+          ><a
+            href="index.html"
+            aria-label="LEAF Libraries home (wordmark)"
+            style="display: block; flex: none; line-height: 0"
+            ><div style="flex: none; contain: layout; overflow: hidden; width: 253px; height: 50px">
+              <img
+                src="assets/logo-wordmark.jpg"
+                alt="LEAF Libraries"
+                style="
+                  position: absolute;
+                  width: 146.98%;
+                  height: 146.98%;
+                  left: -23.6737%;
+                  top: -35.1876%;
+                  max-width: none;
+                  max-height: none;
+                  object-fit: cover;
+                  object-position: 50.391% 74.899%;
+                "
+              /></div
+          ></a>
+        </div>
+        <span class="sp"></span
+        ><label class="m" style="display: flex; gap: 6px; align-items: center"
+          >Language<select class="in" style="padding: 8px">
+            <option>English</option>
+          </select></label
+        ><button class="btn" id="si">Sign In / Register</button>
+      </div>
+      <div class="nb">
+        <nav class="w nav" aria-label="Main">
+          <a data-k="home" href="index.html">Home</a
+          ><a data-k="k12" href="oer-repository.html?aud=K-5,6-8,9-12">K-12 Vault</a
+          ><a data-k="adult" href="oer-repository.html?aud=Adult%20Education"
+            >Adult Literacy Portal</a
+          ><a data-k="repo" href="oer-repository.html">OER Repository</a
+          ><a data-k="hub" href="contributor-hub.html">Contributor Hub</a
+          ><a data-k="about" href="about-impact.html">About &amp; Impact</a>
+        </nav>
+      </div>
+    </header>
+    <div class="pg">
+      <section class="bl">
+        <div
+          class="w"
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 48px;
+            align-items: center;
+            padding-top: 64px;
+            padding-bottom: 64px;
+          "
+        >
+          <div class="col" style="gap: 20px">
+            <h1>Open Windows, Open Minds.</h1>
+            <p style="font-size: 18px">
+              Access thousands of free, vetted, and remixable learning materials curated by
+              educators worldwide.
+            </p>
+            <form class="card col" action="oer-repository.html" method="get">
+              <label for="q">Search all resources</label>
+              <div style="position: relative">
+                <input
+                  id="q"
+                  name="q"
+                  class="in"
+                  style="width: 100%"
+                  autocomplete="off"
+                  placeholder="Search lessons, worksheets, textbooks…"
+                />
+                <ul id="sg" class="sg" hidden></ul>
+              </div>
+              <div style="display: flex; gap: 12px; flex-wrap: wrap">
+                <select class="in" name="subject" aria-label="Subject" style="flex: 1">
+                  <option value="">Subject</option>
+                  <option>Language Arts</option>
+                  <option>Mathematics</option>
+                  <option>Science</option>
+                  <option>Social Studies</option>
+                  <option>English as a Second Language (ESL)</option>
+                  <option>Life Skills</option></select
+                ><select class="in" name="aud" aria-label="Target audience" style="flex: 1">
+                  <option value="">Target audience</option>
+                  <option>Early Childhood</option>
+                  <option>K-5</option>
+                  <option>6-8</option>
+                  <option>9-12</option>
+                  <option>Adult Education</option></select
+                ><button class="btn">Search</button>
+              </div>
+            </form>
+          </div>
+          <img
+            src="assets/hero-learners.svg"
+            alt="Children and adult learners smiling together around a stack of books"
+            style="
+              display: block;
+              width: 100%;
+              height: 100%;
+              min-height: 400px;
+              object-fit: cover;
+              border-radius: 12px;
+            "
+          />
+        </div>
+      </section>
+      <section class="sec">
+        <div class="w col" style="gap: 24px">
+          <h2>Choose your pathway</h2>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+              gap: 24px;
+            "
+          >
+            <div class="card col" style="padding: 32px; gap: 16px">
+              <span class="tag">K-12</span>
+              <h2>K-12 Pathways</h2>
+              <p class="m">Browse by grade band.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap">
+                <a class="tag" href="oer-repository.html?aud=K-5">Elementary</a
+                ><a class="tag" href="oer-repository.html?aud=6-8">Middle School</a
+                ><a class="tag" href="oer-repository.html?aud=9-12">High School</a>
+              </div>
+              <a
+                class="btn"
+                href="oer-repository.html?aud=K-5,6-8,9-12"
+                style="align-self: flex-start"
+                >Explore K-12</a
+              >
+            </div>
+            <div class="card col" style="padding: 32px; gap: 16px; background: #e6f6ec">
+              <span class="tag" style="background: #fff">Adult Learning</span>
+              <h2>Adult Learning Pathways</h2>
+              <p class="m" style="color: #3f4f5e">Browse by learning goal.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap">
+                <a
+                  class="tag"
+                  style="background: #fff"
+                  href="oer-repository.html?aud=Adult%20Education&subject=Life%20Skills"
+                  >Workforce</a
+                ><a
+                  class="tag"
+                  style="background: #fff"
+                  href="oer-repository.html?aud=Adult%20Education"
+                  >Literacy</a
+                ><a
+                  class="tag"
+                  style="background: #fff"
+                  href="oer-repository.html?subject=English%20as%20a%20Second%20Language%20(ESL)"
+                  >ESL</a
+                >
+              </div>
+              <a
+                class="btn g"
+                href="oer-repository.html?aud=Adult%20Education"
+                style="align-self: flex-start"
+                >Explore Adult Learning</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sec bl">
+        <div class="w col" style="gap: 32px">
+          <h2>Trusted by educators</h2>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+              gap: 24px;
+            "
+          >
+            <div class="card">
+              <div
+                style="
+                  font:
+                    800 40px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                "
+              >
+                [500,000]
+              </div>
+              <p class="m">Active resources</p>
+            </div>
+            <div class="card">
+              <div
+                style="
+                  font:
+                    800 40px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                "
+              >
+                [150,000]
+              </div>
+              <p class="m">Total downloads</p>
+            </div>
+            <div class="card">
+              <div
+                style="
+                  font:
+                    800 40px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                "
+              >
+                [30,000]
+              </div>
+              <p class="m">Verified contributing educators</p>
+            </div>
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+              gap: 16px;
+            "
+          >
+            <div class="ph" style="height: 64px; background: #fff">[Partner badge]</div>
+            <div class="ph" style="height: 64px; background: #fff">[Partner badge]</div>
+            <div class="ph" style="height: 64px; background: #fff">[School district]</div>
+            <div class="ph" style="height: 64px; background: #fff">[School district]</div>
+            <div class="ph" style="height: 64px; background: #fff">[Endorsement]</div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer style="background: #08365f; color: #fff; padding: 40px 0">
+      <div
+        class="w"
+        style="
+          display: flex;
+          justify-content: space-between;
+          gap: 32px;
+          flex-wrap: wrap;
+          font-size: 14px;
+        "
+      >
+        <p style="max-width: 520px">
+          © [2026] LEAF Libraries. Content licensed under Creative Commons BY 4.0 unless marked
+          otherwise.
+        </p>
+        <p style="display: flex; gap: 20px; flex-wrap: wrap">
+          <a class="lg" style="color: #fff" href="#">Privacy Policy</a
+          ><a class="lg" style="color: #fff" href="#">Terms of Service</a
+          ><a class="lg" style="color: #fff" href="#">Accessibility (WCAG 2.1 AA)</a>
+        </p>
+      </div>
+    </footer>
+    <dialog id="md">
+      <h3 id="mt"></h3>
+      <div id="mb"></div>
+      <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+    <div id="ts" role="status" aria-live="polite"></div>
+    <script>
+      const $ = (s, r = document) => r.querySelector(s),
+        $$ = (s, r = document) => [...r.querySelectorAll(s)],
+        esc = (s) =>
+          s.replace(
+            /[&<>"]/g,
+            (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
+          );
+      const ls = (k, v) => {
+        try {
+          return v === undefined
+            ? localStorage.getItem(k)
+            : v === null
+              ? localStorage.removeItem(k)
+              : localStorage.setItem(k, v);
+        } catch (e) {}
+      };
+      function modal(t, h) {
+        $("#mt").textContent = t;
+        $("#mb").innerHTML = h;
+        $("#md").showModal();
+      }
+      function toast(m) {
+        const t = $("#ts");
+        t.textContent = m;
+        t.classList.add("on");
+        clearTimeout(toast.i);
+        toast.i = setTimeout(() => t.classList.remove("on"), 2600);
+      }
+      (function () {
+        const f = location.pathname.split("/").pop() || "index.html",
+          a = new URLSearchParams(location.search).get("aud") || "";
+        const k =
+          f === "index.html"
+            ? "home"
+            : f.startsWith("resource-")
+              ? "repo"
+              : f === "contributor-hub.html"
+                ? "hub"
+                : f === "about-impact.html"
+                  ? "about"
+                  : a === "K-5,6-8,9-12"
+                    ? "k12"
+                    : a === "Adult Education"
+                      ? "adult"
+                      : "repo";
+        const l = $(".nav [data-k=" + k + "]");
+        l.classList.add("on");
+        l.setAttribute("aria-current", "page");
+        const si = $("#si");
+        function upd() {
+          const u = ls("u");
+          si.textContent = u ? "Sign out (" + u.split("@")[0] + ")" : "Sign In / Register";
+        }
+        upd();
+        si.onclick = () => {
+          if (ls("u")) {
+            ls("u", null);
+            upd();
+            toast("Signed out");
+          } else
+            modal(
+              "Sign in or register",
+              '<form id="sif" class="col"><label for="em">Email</label><input id="em" type="email" class="in" required><label for="pw">Password</label><input id="pw" type="password" class="in" required minlength="6"><button class="btn">Continue</button></form>',
+            );
+        };
+        document.addEventListener("submit", (e) => {
+          if (e.target.id === "sif") {
+            e.preventDefault();
+            ls("u", $("#em").value);
+            $("#md").close();
+            upd();
+            toast("Signed in");
+          }
+        });
+        $$(".lg").forEach(
+          (a) =>
+            (a.onclick = (e) => {
+              e.preventDefault();
+              modal(a.textContent, LEGAL[a.textContent]);
+            }),
+        );
+      })();
+      const LEGAL = {
+        "Privacy Policy":
+          '<p class="m" style="margin:0 0 8px"><b>Effective [date].</b> LEAF Libraries (\u201cwe\u201d, \u201cus\u201d) hosts free, openly licensed learning materials. This policy explains what we collect, why, and the choices you have.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Information we collect</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li><b>Account details</b> you give us, such as your name, email address and role.</li><li><b>Content you contribute</b>, including files, descriptions, reviews and remixes.</li><li><b>Usage data</b>, such as pages viewed, searches and downloads, and basic device and browser information.</li><li><b>Cookies and local storage</b> that keep you signed in and remember choices like saved resources.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">How we use it</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>To run the site, show search results and let you save, download and remix resources.</li><li>To review contributions and keep the library safe and accurate.</li><li>To understand which materials help educators so we can improve the site.</li><li>To contact you about your account or about changes to our policies.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Sharing</h4><p class="m" style="margin:0 0 8px">We do not sell your personal information. We share it only with service providers who help us run the site under written agreements, when the law requires it, or to protect the safety of our community. Anything you publish as a contribution is public and carries the open license you chose.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Retention and security</h4><p class="m" style="margin:0 0 8px">We keep account data while your account is active and delete or anonymize it within a reasonable period afterward. We use industry-standard safeguards, but no online service can promise perfect security.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Your choices</h4><p class="m" style="margin:0 0 8px">You can ask to see, correct, export or delete your personal information at any time, and you can unsubscribe from emails. Openly licensed content you already shared may remain available under its license.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Children</h4><p class="m" style="margin:0 0 8px">Accounts are intended for educators, adult learners and contributors. We do not knowingly create accounts for children under 13. Resources for K-12 learners are meant to be used with the guidance of a teacher or parent.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Changes and contact</h4><p class="m" style="margin:0 0 8px">We will post updates here and change the effective date. Questions? Write to [privacy contact email].</p>',
+        "Terms of Service":
+          '<p class="m" style="margin:0 0 8px"><b>Effective [date].</b> By using LEAF Libraries you agree to these terms. If you do not agree, please do not use the site.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">1. Accounts</h4><p class="m" style="margin:0 0 8px">Give accurate information, keep your password private, and tell us if you think your account was misused. You are responsible for activity under your account.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">2. Using resources</h4><p class="m" style="margin:0 0 8px">Every resource shows its license, such as CC-BY or CC-BY-SA. You may use, share and adapt it only as that license allows, and you must give the credit the license requires.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">3. Contributing</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>You keep the copyright in what you create.</li><li>You choose an open license in the licensing wizard and grant everyone the rights that license describes.</li><li>You promise that you own the work or have permission to share it, and that it does not infringe anyone\u2019s rights or include private information.</li><li>Contributions go through editorial review and may be edited, labeled, declined or removed.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">4. Acceptable use</h4><p class="m" style="margin:0 0 8px">Do not upload harmful, hateful, deceptive or unlawful material, attempt to break or overload the site, scrape it in ways that disrupt service, or misrepresent who you are or who made a resource.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">5. Takedowns</h4><p class="m" style="margin:0 0 8px">If you believe a resource infringes your rights, contact us at [copyright contact email] with the link and details. We will review it promptly and may remove content while we do.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">6. No warranty and liability</h4><p class="m" style="margin:0 0 8px">Resources are provided \u201cas is\u201d. Contributors are volunteers, so we cannot guarantee accuracy, suitability or availability. To the extent the law allows, LEAF Libraries is not liable for losses from using the site.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">7. Ending and changes</h4><p class="m" style="margin:0 0 8px">You may close your account at any time, and we may suspend accounts that break these terms. We may update the terms and will post the new effective date. These terms are governed by the laws of [jurisdiction].</p>',
+        "Accessibility (WCAG 2.1 AA)":
+          '<p class="m" style="margin:0 0 8px">LEAF Libraries is built so that every learner and educator can use it. Our goal is to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">What we do</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>Pages use clear headings and landmarks so screen readers can move around quickly.</li><li>Everything works with a keyboard, with a visible focus outline on links, buttons and fields.</li><li>Form fields have labels, and icons-only buttons have text names.</li><li>Text and controls use strong color contrast, and information is never shown by color alone.</li><li>Pages adapt to phones and tablets and work when text is enlarged.</li><li>Images carry text descriptions, and decorative images are hidden from assistive technology.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">For contributors</h4><p class="m" style="margin:0 0 8px">Accessible resources help more learners. We encourage contributors to add headings, image descriptions, captions for video and readable file formats, and reviewers check for these during vetting.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Known limits</h4><p class="m" style="margin:0 0 8px">Some older or third-party resources may not yet meet every guideline. We are fixing these over time and will note them on the resource when we know.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Tell us</h4><p class="m" style="margin:0 0 8px">If something is hard to use, write to [accessibility contact email] with the page and what happened. We aim to reply within a few business days and offer an alternative format when we can.</p>',
+      };
+      const RS = [
+        { t: "Adult Fractions in Daily Life", u: "resource-detail.html" },
+        { t: "Fractions on a Number Line", u: "resource-fractions-number-line.html" },
+        { t: "Measuring for Work: Unit", u: "resource-measuring-for-work.html" },
+        { t: "Percentages and Discounts", u: "resource-percentages-discounts.html" },
+        { t: "Fraction Fluency Assessment", u: "resource-fraction-fluency-assessment.html" },
+        { t: "Recipe Math: ESL Edition", u: "resource-recipe-math-esl.html" },
+      ];
+      const qi = $("#q"),
+        sg = $("#sg");
+      qi.addEventListener("input", () => {
+        const v = qi.value.trim().toLowerCase(),
+          m = v ? RS.filter((r) => r.t.toLowerCase().includes(v)) : [];
+        sg.innerHTML = m.map((r) => '<li><a href="' + r.u + '">' + r.t + "</a></li>").join("");
+        sg.hidden = !m.length;
+      });
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest("#q,#sg")) sg.hidden = true;
+      });
+    </script>
+  </body>
+</html>

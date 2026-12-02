@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OER Repository – LEAF Libraries</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hd">
+      <div class="w top">
+        <div style="display: flex; align-items: center; gap: 12px">
+          <a
+            href="index.html"
+            aria-label="LEAF Libraries home (logo mark)"
+            style="display: block; flex: none; line-height: 0"
+            ><img
+              src="assets/logo-mark.jpg"
+              alt=""
+              width="96"
+              height="53"
+              style="
+                flex: none;
+                width: 70px;
+                height: 47px;
+                object-fit: cover;
+                object-position: 48.2759% 49.6897%;
+                object-view-box: inset(17.1548% 26.7857% 17.369% 25%);
+              " /></a
+          ><a
+            href="index.html"
+            aria-label="LEAF Libraries home (wordmark)"
+            style="display: block; flex: none; line-height: 0"
+            ><div style="flex: none; contain: layout; overflow: hidden; width: 253px; height: 50px">
+              <img
+                src="assets/logo-wordmark.jpg"
+                alt="LEAF Libraries"
+                style="
+                  position: absolute;
+                  width: 146.98%;
+                  height: 146.98%;
+                  left: -23.6737%;
+                  top: -35.1876%;
+                  max-width: none;
+                  max-height: none;
+                  object-fit: cover;
+                  object-position: 50.391% 74.899%;
+                "
+              /></div
+          ></a>
+        </div>
+        <span class="sp"></span
+        ><label class="m" style="display: flex; gap: 6px; align-items: center"
+          >Language<select class="in" style="padding: 8px">
+            <option>English</option>
+          </select></label
+        ><button class="btn" id="si">Sign In / Register</button>
+      </div>
+      <div class="nb">
+        <nav class="w nav" aria-label="Main">
+          <a data-k="home" href="index.html">Home</a
+          ><a data-k="k12" href="oer-repository.html?aud=K-5,6-8,9-12">K-12 Vault</a
+          ><a data-k="adult" href="oer-repository.html?aud=Adult%20Education"
+            >Adult Literacy Portal</a
+          ><a data-k="repo" href="oer-repository.html">OER Repository</a
+          ><a data-k="hub" href="contributor-hub.html">Contributor Hub</a
+          ><a data-k="about" href="about-impact.html">About &amp; Impact</a>
+        </nav>
+      </div>
+    </header>
+    <div class="pg">
+      <div class="w" style="padding-top: 24px; padding-bottom: 56px">
+        <nav aria-label="Breadcrumb" class="m" style="margin-bottom: 16px">
+          <a href="index.html">Home</a> › OER Repository
+        </nav>
+        <div class="rg">
+          <aside class="card">
+            <h3 style="margin-bottom: 16px">Filters</h3>
+            <fieldset style="border: 0; padding: 0; margin: 0 0 24px">
+              <legend
+                style="
+                  font:
+                    700 15px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                  margin-bottom: 8px;
+                "
+              >
+                Audience
+              </legend>
+              <label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Early Childhood</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />K-5</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />6-8</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />9-12</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Adult Education</label
+              >
+            </fieldset>
+            <fieldset style="border: 0; padding: 0; margin: 0 0 24px">
+              <legend
+                style="
+                  font:
+                    700 15px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                  margin-bottom: 8px;
+                "
+              >
+                Subject
+              </legend>
+              <label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Language Arts</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Mathematics</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Science</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Social Studies</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />English as a Second Language
+                (ESL)</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Life Skills</label
+              >
+            </fieldset>
+            <fieldset style="border: 0; padding: 0; margin: 0 0 24px">
+              <legend
+                style="
+                  font:
+                    700 15px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                  margin-bottom: 8px;
+                "
+              >
+                Resource Type
+              </legend>
+              <label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Full Curricula</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Lesson Plans</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Worksheets</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Interactive Software</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Textbooks</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Assessments</label
+              >
+            </fieldset>
+            <fieldset style="border: 0; padding: 0; margin: 0 0 24px">
+              <legend
+                style="
+                  font:
+                    700 15px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                  margin-bottom: 8px;
+                "
+              >
+                License
+              </legend>
+              <label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />CC-BY</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />CC-BY-SA</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />CC-BY-NC</label
+              ><label style="display: flex; gap: 8px; align-items: center; min-height: 28px"
+                ><input type="checkbox" autocomplete="off" />Public Domain</label
+              >
+            </fieldset>
+            <button type="button" class="btn o" id="cl">Clear filters</button>
+          </aside>
+          <div class="col" style="gap: 20px">
+            <form id="sf" style="display: flex; gap: 12px">
+              <label for="sq" style="position: absolute; left: -9999px">Search resources</label
+              ><input
+                id="sq"
+                autocomplete="off"
+                class="in"
+                style="flex: 1"
+                placeholder="Search lessons, worksheets, textbooks…"
+              /><button class="btn">Search</button>
+            </form>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 12px;
+              "
+            >
+              <p id="cnt" style="font-weight: 600"></p>
+              <label
+                >Sort by
+                <select id="so" class="in" style="padding: 8px">
+                  <option>Most Downloaded</option>
+                  <option>Highest Rated</option>
+                  <option>Newest Additions</option>
+                </select></label
+              >
+            </div>
+            <div id="gr" class="gr">
+              <article
+                class="card col rc"
+                data-u="resource-detail.html"
+                data-a="|Adult Education|"
+                data-s="|Mathematics|"
+                data-t="|Lesson Plans|"
+                data-l="|CC-BY|"
+                data-o0="1"
+                data-o1="3"
+                data-o2="5"
+                data-h="adult fractions in daily life adult education mathematics lesson plans practice adding, comparing and scaling fractions using prices, recipes and paychecks adults meet every day."
+              >
+                <img
+                  src="assets/thumb-1.svg"
+                  alt=""
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 120px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                  "
+                /><span class="tag">CC-BY</span>
+                <h3><a href="resource-detail.html">Adult Fractions in Daily Life</a></h3>
+                <p class="m">
+                  Practice adding, comparing and scaling fractions using prices, recipes and
+                  paychecks adults meet every day.
+                </p>
+                <p class="m">By [Author name]</p>
+                <div style="display: flex; justify-content: space-between; align-items: center">
+                  <span
+                    role="img"
+                    aria-label="Rated 4 out of 5"
+                    style="color: #146b3a; letter-spacing: 2px"
+                    >★★★★☆</span
+                  ><button
+                    type="button"
+                    class="btn o sv"
+                    data-i="0"
+                    style="padding: 6px 12px"
+                    aria-pressed="false"
+                    aria-label="Save Adult Fractions in Daily Life to bookmarks"
+                  >
+                    Save
+                  </button>
+                </div>
+              </article>
+              <article
+                class="card col rc"
+                data-u="resource-fractions-number-line.html"
+                data-a="|K-5|6-8|"
+                data-s="|Mathematics|"
+                data-t="|Interactive Software|"
+                data-l="|CC-BY-SA|"
+                data-o0="2"
+                data-o1="1"
+                data-o2="6"
+                data-h="fractions on a number line k-5 6-8 mathematics interactive software learners place and compare fractions on a number line with printable strips and a short interactive."
+              >
+                <img
+                  src="assets/thumb-2.svg"
+                  alt=""
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 120px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                  "
+                /><span class="tag">CC-BY-SA</span>
+                <h3>
+                  <a href="resource-fractions-number-line.html">Fractions on a Number Line</a>
+                </h3>
+                <p class="m">
+                  Learners place and compare fractions on a number line with printable strips and a
+                  short interactive.
+                </p>
+                <p class="m">By [Author name]</p>
+                <div style="display: flex; justify-content: space-between; align-items: center">
+                  <span
+                    role="img"
+                    aria-label="Rated 4 out of 5"
+                    style="color: #146b3a; letter-spacing: 2px"
+                    >★★★★☆</span
+                  ><button
+                    type="button"
+                    class="btn o sv"
+                    data-i="1"
+                    style="padding: 6px 12px"
+                    aria-pressed="false"
+                    aria-label="Save Fractions on a Number Line to bookmarks"
+                  >
+                    Save
+                  </button>
+                </div>
+              </article>
+              <article
+                class="card col rc"
+                data-u="resource-measuring-for-work.html"
+                data-a="|Adult Education|"
+                data-s="|Mathematics|Life Skills|"
+                data-t="|Full Curricula|"
+                data-l="|CC-BY-NC|"
+                data-o0="3"
+                data-o1="2"
+                data-o2="1"
+                data-h="measuring for work: unit adult education mathematics life skills full curricula a unit on reading rulers and tape measures, converting units and estimating, built around workplace tasks."
+              >
+                <img
+                  src="assets/thumb-3.svg"
+                  alt=""
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 120px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                  "
+                /><span class="tag">CC-BY-NC</span>
+                <h3><a href="resource-measuring-for-work.html">Measuring for Work: Unit</a></h3>
+                <p class="m">
+                  A unit on reading rulers and tape measures, converting units and estimating, built
+                  around workplace tasks.
+                </p>
+                <p class="m">By [Author name]</p>
+                <div style="display: flex; justify-content: space-between; align-items: center">
+                  <span
+                    role="img"
+                    aria-label="Rated 4 out of 5"
+                    style="color: #146b3a; letter-spacing: 2px"
+                    >★★★★☆</span
+                  ><button
+                    type="button"
+                    class="btn o sv"
+                    data-i="2"
+                    style="padding: 6px 12px"
+                    aria-pressed="false"
+                    aria-label="Save Measuring for Work: Unit to bookmarks"
+                  >
+                    Save
+                  </button>
+                </div>
+              </article>
+              <article
+                class="card col rc"
+                data-u="resource-percentages-discounts.html"
+                data-a="|9-12|Adult Education|"
+                data-s="|Mathematics|Life Skills|"
+                data-t="|Worksheets|"
+                data-l="|Public Domain|"
+                data-o0="4"
+                data-o1="6"
+                data-o2="2"
+                data-h="percentages and discounts 9-12 adult education mathematics life skills worksheets worksheets on percentages, discounts and sales tax using real shopping scenarios."
+              >
+                <img
+                  src="assets/thumb-4.svg"
+                  alt=""
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 120px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                  "
+                /><span class="tag">Public Domain</span>
+                <h3><a href="resource-percentages-discounts.html">Percentages and Discounts</a></h3>
+                <p class="m">
+                  Worksheets on percentages, discounts and sales tax using real shopping scenarios.
+                </p>
+                <p class="m">By [Author name]</p>
+                <div style="display: flex; justify-content: space-between; align-items: center">
+                  <span
+                    role="img"
+                    aria-label="Rated 4 out of 5"
+                    style="color: #146b3a; letter-spacing: 2px"
+                    >★★★★☆</span
+                  ><button
+                    type="button"
+                    class="btn o sv"
+                    data-i="3"
+                    style="padding: 6px 12px"
+                    aria-pressed="false"
+                    aria-label="Save Percentages and Discounts to bookmarks"
+                  >
+                    Save
+                  </button>
+                </div>
+              </article>
+              <article
+                class="card col rc"
+                data-u="resource-fraction-fluency-assessment.html"
+                data-a="|6-8|Adult Education|"
+                data-s="|Mathematics|"
+                data-t="|Assessments|"
+                data-l="|CC-BY|"
+                data-o0="5"
+                data-o1="4"
+                data-o2="3"
+                data-h="fraction fluency assessment 6-8 adult education mathematics assessments a short assessment to check accuracy and speed with fraction operations before and after instruction."
+              >
+                <img
+                  src="assets/thumb-5.svg"
+                  alt=""
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 120px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                  "
+                /><span class="tag">CC-BY</span>
+                <h3>
+                  <a href="resource-fraction-fluency-assessment.html"
+                    >Fraction Fluency Assessment</a
+                  >
+                </h3>
+                <p class="m">
+                  A short assessment to check accuracy and speed with fraction operations before and
+                  after instruction.
+                </p>
+                <p class="m">By [Author name]</p>
+                <div style="display: flex; justify-content: space-between; align-items: center">
+                  <span
+                    role="img"
+                    aria-label="Rated 4 out of 5"
+                    style="color: #146b3a; letter-spacing: 2px"
+                    >★★★★☆</span
+                  ><button
+                    type="button"
+                    class="btn o sv"
+                    data-i="4"
+                    style="padding: 6px 12px"
+                    aria-pressed="false"
+                    aria-label="Save Fraction Fluency Assessment to bookmarks"
+                  >
+                    Save
+                  </button>
+                </div>
+              </article>
+              <article
+                class="card col rc"
+                data-u="resource-recipe-math-esl.html"
+                data-a="|Adult Education|"
+                data-s="|English as a Second Language (ESL)|Mathematics|"
+                data-t="|Lesson Plans|"
+                data-l="|CC-BY-SA|"
+                data-o0="6"
+                data-o1="5"
+                data-o2="4"
+                data-h="recipe math: esl edition adult education english as a second language (esl) mathematics lesson plans scale recipes up and down while building english vocabulary for measurements and quantities."
+              >
+                <img
+                  src="assets/thumb-6.svg"
+                  alt=""
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 120px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                  "
+                /><span class="tag">CC-BY-SA</span>
+                <h3><a href="resource-recipe-math-esl.html">Recipe Math: ESL Edition</a></h3>
+                <p class="m">
+                  Scale recipes up and down while building English vocabulary for measurements and
+                  quantities.
+                </p>
+                <p class="m">By [Author name]</p>
+                <div style="display: flex; justify-content: space-between; align-items: center">
+                  <span
+                    role="img"
+                    aria-label="Rated 4 out of 5"
+                    style="color: #146b3a; letter-spacing: 2px"
+                    >★★★★☆</span
+                  ><button
+                    type="button"
+                    class="btn o sv"
+                    data-i="5"
+                    style="padding: 6px 12px"
+                    aria-pressed="false"
+                    aria-label="Save Recipe Math: ESL Edition to bookmarks"
+                  >
+                    Save
+                  </button>
+                </div>
+              </article>
+            </div>
+            <div id="ne" class="card" hidden><p>No resources match your filters.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer style="background: #08365f; color: #fff; padding: 40px 0">
+      <div
+        class="w"
+        style="
+          display: flex;
+          justify-content: space-between;
+          gap: 32px;
+          flex-wrap: wrap;
+          font-size: 14px;
+        "
+      >
+        <p style="max-width: 520px">
+          © [2026] LEAF Libraries. Content licensed under Creative Commons BY 4.0 unless marked
+          otherwise.
+        </p>
+        <p style="display: flex; gap: 20px; flex-wrap: wrap">
+          <a class="lg" style="color: #fff" href="#">Privacy Policy</a
+          ><a class="lg" style="color: #fff" href="#">Terms of Service</a
+          ><a class="lg" style="color: #fff" href="#">Accessibility (WCAG 2.1 AA)</a>
+        </p>
+      </div>
+    </footer>
+    <dialog id="md">
+      <h3 id="mt"></h3>
+      <div id="mb"></div>
+      <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+    <div id="ts" role="status" aria-live="polite"></div>
+    <script>
+      const $ = (s, r = document) => r.querySelector(s),
+        $$ = (s, r = document) => [...r.querySelectorAll(s)],
+        esc = (s) =>
+          s.replace(
+            /[&<>"]/g,
+            (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
+          );
+      const ls = (k, v) => {
+        try {
+          return v === undefined
+            ? localStorage.getItem(k)
+            : v === null
+              ? localStorage.removeItem(k)
+              : localStorage.setItem(k, v);
+        } catch (e) {}
+      };
+      function modal(t, h) {
+        $("#mt").textContent = t;
+        $("#mb").innerHTML = h;
+        $("#md").showModal();
+      }
+      function toast(m) {
+        const t = $("#ts");
+        t.textContent = m;
+        t.classList.add("on");
+        clearTimeout(toast.i);
+        toast.i = setTimeout(() => t.classList.remove("on"), 2600);
+      }
+      (function () {
+        const f = location.pathname.split("/").pop() || "index.html",
+          a = new URLSearchParams(location.search).get("aud") || "";
+        const k =
+          f === "index.html"
+            ? "home"
+            : f.startsWith("resource-")
+              ? "repo"
+              : f === "contributor-hub.html"
+                ? "hub"
+                : f === "about-impact.html"
+                  ? "about"
+                  : a === "K-5,6-8,9-12"
+                    ? "k12"
+                    : a === "Adult Education"
+                      ? "adult"
+                      : "repo";
+        const l = $(".nav [data-k=" + k + "]");
+        l.classList.add("on");
+        l.setAttribute("aria-current", "page");
+        const si = $("#si");
+        function upd() {
+          const u = ls("u");
+          si.textContent = u ? "Sign out (" + u.split("@")[0] + ")" : "Sign In / Register";
+        }
+        upd();
+        si.onclick = () => {
+          if (ls("u")) {
+            ls("u", null);
+            upd();
+            toast("Signed out");
+          } else
+            modal(
+              "Sign in or register",
+              '<form id="sif" class="col"><label for="em">Email</label><input id="em" type="email" class="in" required><label for="pw">Password</label><input id="pw" type="password" class="in" required minlength="6"><button class="btn">Continue</button></form>',
+            );
+        };
+        document.addEventListener("submit", (e) => {
+          if (e.target.id === "sif") {
+            e.preventDefault();
+            ls("u", $("#em").value);
+            $("#md").close();
+            upd();
+            toast("Signed in");
+          }
+        });
+        $$(".lg").forEach(
+          (a) =>
+            (a.onclick = (e) => {
+              e.preventDefault();
+              modal(a.textContent, LEGAL[a.textContent]);
+            }),
+        );
+      })();
+      const LEGAL = {
+        "Privacy Policy":
+          '<p class="m" style="margin:0 0 8px"><b>Effective [date].</b> LEAF Libraries (\u201cwe\u201d, \u201cus\u201d) hosts free, openly licensed learning materials. This policy explains what we collect, why, and the choices you have.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Information we collect</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li><b>Account details</b> you give us, such as your name, email address and role.</li><li><b>Content you contribute</b>, including files, descriptions, reviews and remixes.</li><li><b>Usage data</b>, such as pages viewed, searches and downloads, and basic device and browser information.</li><li><b>Cookies and local storage</b> that keep you signed in and remember choices like saved resources.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">How we use it</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>To run the site, show search results and let you save, download and remix resources.</li><li>To review contributions and keep the library safe and accurate.</li><li>To understand which materials help educators so we can improve the site.</li><li>To contact you about your account or about changes to our policies.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Sharing</h4><p class="m" style="margin:0 0 8px">We do not sell your personal information. We share it only with service providers who help us run the site under written agreements, when the law requires it, or to protect the safety of our community. Anything you publish as a contribution is public and carries the open license you chose.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Retention and security</h4><p class="m" style="margin:0 0 8px">We keep account data while your account is active and delete or anonymize it within a reasonable period afterward. We use industry-standard safeguards, but no online service can promise perfect security.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Your choices</h4><p class="m" style="margin:0 0 8px">You can ask to see, correct, export or delete your personal information at any time, and you can unsubscribe from emails. Openly licensed content you already shared may remain available under its license.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Children</h4><p class="m" style="margin:0 0 8px">Accounts are intended for educators, adult learners and contributors. We do not knowingly create accounts for children under 13. Resources for K-12 learners are meant to be used with the guidance of a teacher or parent.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Changes and contact</h4><p class="m" style="margin:0 0 8px">We will post updates here and change the effective date. Questions? Write to [privacy contact email].</p>',
+        "Terms of Service":
+          '<p class="m" style="margin:0 0 8px"><b>Effective [date].</b> By using LEAF Libraries you agree to these terms. If you do not agree, please do not use the site.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">1. Accounts</h4><p class="m" style="margin:0 0 8px">Give accurate information, keep your password private, and tell us if you think your account was misused. You are responsible for activity under your account.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">2. Using resources</h4><p class="m" style="margin:0 0 8px">Every resource shows its license, such as CC-BY or CC-BY-SA. You may use, share and adapt it only as that license allows, and you must give the credit the license requires.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">3. Contributing</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>You keep the copyright in what you create.</li><li>You choose an open license in the licensing wizard and grant everyone the rights that license describes.</li><li>You promise that you own the work or have permission to share it, and that it does not infringe anyone\u2019s rights or include private information.</li><li>Contributions go through editorial review and may be edited, labeled, declined or removed.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">4. Acceptable use</h4><p class="m" style="margin:0 0 8px">Do not upload harmful, hateful, deceptive or unlawful material, attempt to break or overload the site, scrape it in ways that disrupt service, or misrepresent who you are or who made a resource.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">5. Takedowns</h4><p class="m" style="margin:0 0 8px">If you believe a resource infringes your rights, contact us at [copyright contact email] with the link and details. We will review it promptly and may remove content while we do.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">6. No warranty and liability</h4><p class="m" style="margin:0 0 8px">Resources are provided \u201cas is\u201d. Contributors are volunteers, so we cannot guarantee accuracy, suitability or availability. To the extent the law allows, LEAF Libraries is not liable for losses from using the site.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">7. Ending and changes</h4><p class="m" style="margin:0 0 8px">You may close your account at any time, and we may suspend accounts that break these terms. We may update the terms and will post the new effective date. These terms are governed by the laws of [jurisdiction].</p>',
+        "Accessibility (WCAG 2.1 AA)":
+          '<p class="m" style="margin:0 0 8px">LEAF Libraries is built so that every learner and educator can use it. Our goal is to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">What we do</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>Pages use clear headings and landmarks so screen readers can move around quickly.</li><li>Everything works with a keyboard, with a visible focus outline on links, buttons and fields.</li><li>Form fields have labels, and icons-only buttons have text names.</li><li>Text and controls use strong color contrast, and information is never shown by color alone.</li><li>Pages adapt to phones and tablets and work when text is enlarged.</li><li>Images carry text descriptions, and decorative images are hidden from assistive technology.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">For contributors</h4><p class="m" style="margin:0 0 8px">Accessible resources help more learners. We encourage contributors to add headings, image descriptions, captions for video and readable file formats, and reviewers check for these during vetting.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Known limits</h4><p class="m" style="margin:0 0 8px">Some older or third-party resources may not yet meet every guideline. We are fixing these over time and will note them on the resource when we know.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Tell us</h4><p class="m" style="margin:0 0 8px">If something is hard to use, write to [accessibility contact email] with the page and what happened. We aim to reply within a few business days and offer an alternative format when we can.</p>',
+      };
+      const P = new URLSearchParams(location.search),
+        fs = $$("aside fieldset"),
+        K = ["a", "s", "t", "l"],
+        gr = $("#gr"),
+        cs = $$(".rc"),
+        sq = $("#sq");
+      const lab = (i) => i.parentNode.textContent.trim();
+      (P.get("aud") || "").split(",").forEach((v) =>
+        $$("input", fs[0]).forEach((i) => {
+          if (lab(i) === v) i.checked = true;
+        }),
+      );
+      $$("input", fs[1]).forEach((i) => {
+        if (lab(i) === P.get("subject")) i.checked = true;
+      });
+      sq.value = (P.get("q") || "").trim();
+      let sv = JSON.parse(ls("sv") || "[]");
+      function run() {
+        const sel = fs.map((f) => $$("input:checked", f).map(lab)),
+          tk = sq.value.toLowerCase().split(/\s+/).filter(Boolean),
+          o = "o" + $("#so").selectedIndex;
+        let n = 0;
+        cs.slice()
+          .sort((a, b) => a.dataset[o] - b.dataset[o])
+          .forEach((c) => {
+            gr.appendChild(c);
+            const ok =
+              sel.every(
+                (s, i) => !s.length || s.some((v) => c.dataset[K[i]].includes("|" + v + "|")),
+              ) && tk.every((t) => c.dataset.h.includes(t));
+            c.hidden = !ok;
+            n += ok;
+          });
+        $("#cnt").textContent =
+          "Showing " +
+          n +
+          " resource" +
+          (n == 1 ? "" : "s") +
+          (sq.value.trim() ? " for \u201c" + sq.value.trim() + "\u201d" : "");
+        $("#ne").hidden = n > 0;
+      }
+      $$(".sv").forEach((b) => {
+        const on = sv.includes(+b.dataset.i);
+        b.textContent = on ? "Saved \u2713" : "Save";
+        b.setAttribute("aria-pressed", on);
+      });
+      gr.addEventListener("click", (e) => {
+        const c = e.target.closest(".rc"),
+          b = e.target.closest(".sv");
+        if (b) {
+          const i = +b.dataset.i,
+            on = !sv.includes(i);
+          sv = on ? sv.concat(i) : sv.filter((x) => x !== i);
+          ls("sv", JSON.stringify(sv));
+          b.textContent = on ? "Saved \u2713" : "Save";
+          b.setAttribute("aria-pressed", on);
+          toast(on ? "Saved to bookmarks" : "Removed from bookmarks");
+          return;
+        }
+        if (c && !e.target.closest("a")) location.href = c.dataset.u;
+      });
+      $$("aside input,#so").forEach((x) => (x.onchange = run));
+      sq.oninput = run;
+      $("#sf").onsubmit = (e) => {
+        e.preventDefault();
+        run();
+      };
+      $("#cl").onclick = () => {
+        $$("aside input").forEach((i) => (i.checked = false));
+        sq.value = "";
+        run();
+      };
+      run();
+    </script>
+  </body>
+</html>

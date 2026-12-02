@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contributor Hub – LEAF Libraries</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hd">
+      <div class="w top">
+        <div style="display: flex; align-items: center; gap: 12px">
+          <a
+            href="index.html"
+            aria-label="LEAF Libraries home (logo mark)"
+            style="display: block; flex: none; line-height: 0"
+            ><img
+              src="assets/logo-mark.jpg"
+              alt=""
+              width="96"
+              height="53"
+              style="
+                flex: none;
+                width: 70px;
+                height: 47px;
+                object-fit: cover;
+                object-position: 48.2759% 49.6897%;
+                object-view-box: inset(17.1548% 26.7857% 17.369% 25%);
+              " /></a
+          ><a
+            href="index.html"
+            aria-label="LEAF Libraries home (wordmark)"
+            style="display: block; flex: none; line-height: 0"
+            ><div style="flex: none; contain: layout; overflow: hidden; width: 253px; height: 50px">
+              <img
+                src="assets/logo-wordmark.jpg"
+                alt="LEAF Libraries"
+                style="
+                  position: absolute;
+                  width: 146.98%;
+                  height: 146.98%;
+                  left: -23.6737%;
+                  top: -35.1876%;
+                  max-width: none;
+                  max-height: none;
+                  object-fit: cover;
+                  object-position: 50.391% 74.899%;
+                "
+              /></div
+          ></a>
+        </div>
+        <span class="sp"></span
+        ><label class="m" style="display: flex; gap: 6px; align-items: center"
+          >Language<select class="in" style="padding: 8px">
+            <option>English</option>
+          </select></label
+        ><button class="btn" id="si">Sign In / Register</button>
+      </div>
+      <div class="nb">
+        <nav class="w nav" aria-label="Main">
+          <a data-k="home" href="index.html">Home</a
+          ><a data-k="k12" href="oer-repository.html?aud=K-5,6-8,9-12">K-12 Vault</a
+          ><a data-k="adult" href="oer-repository.html?aud=Adult%20Education"
+            >Adult Literacy Portal</a
+          ><a data-k="repo" href="oer-repository.html">OER Repository</a
+          ><a data-k="hub" href="contributor-hub.html">Contributor Hub</a
+          ><a data-k="about" href="about-impact.html">About &amp; Impact</a>
+        </nav>
+      </div>
+    </header>
+    <div class="pg">
+      <section class="bl">
+        <div class="w col" style="padding-top: 56px; padding-bottom: 56px; gap: 16px">
+          <span class="tag">Contributor Hub</span>
+          <h1>Share your expertise.</h1>
+          <p style="font-size: 18px; max-width: 720px">
+            Help eliminate educational inequity by adding your resources to the global commons.
+          </p>
+        </div>
+      </section>
+      <section class="sec">
+        <div class="w col" style="gap: 24px">
+          <div style="display: flex; gap: 12px; flex-wrap: wrap">
+            <button type="button" class="btn o stp on" data-s="0">1 Core files</button
+            ><button type="button" class="btn o stp" data-s="1">2 Metadata tagging</button
+            ><button type="button" class="btn o stp" data-s="2">3 Licensing wizard</button>
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+              gap: 24px;
+            "
+          >
+            <div class="card col sc on">
+              <h3>Step 1: Core files</h3>
+              <div id="dz" class="ph" style="min-height: 200px; flex-direction: column; gap: 8px">
+                Drag and drop files here<button type="button" id="bf" class="btn o">
+                  Browse files</button
+                ><input type="file" id="fi" multiple hidden />
+                <ul id="fl" style="margin: 0; padding-left: 18px; text-align: left"></ul>
+              </div>
+              <p class="m">Secure upload. [Accepted formats]</p>
+            </div>
+            <div class="card col sc">
+              <h3>Step 2: Metadata</h3>
+              <label for="t">Title</label><input id="t" class="in" /><label for="d"
+                >Description</label
+              ><textarea id="d" class="in" rows="3"></textarea
+              ><label for="s">Subject category</label
+              ><select id="s" class="in">
+                <option>Select</option>
+                <option>Language Arts</option>
+                <option>Mathematics</option>
+                <option>Science</option>
+                <option>Social Studies</option>
+                <option>English as a Second Language (ESL)</option>
+                <option>Life Skills</option></select
+              ><label for="g">Grade target</label
+              ><select id="g" class="in">
+                <option>Select</option>
+                <option>Early Childhood</option>
+                <option>K-5</option>
+                <option>6-8</option>
+                <option>9-12</option>
+                <option>Adult Education</option></select
+              ><label for="c">Core competencies</label><input id="c" class="in" />
+            </div>
+            <div class="card col sc">
+              <h3>Step 3: Licensing wizard</h3>
+              <fieldset class="col" style="border: 0; padding: 0; margin: 0">
+                <legend>Allow commercial use?</legend>
+                <label><input type="radio" name="a" value="yes" /> Yes</label
+                ><label><input type="radio" name="a" value="no" /> No</label>
+              </fieldset>
+              <fieldset class="col" style="border: 0; padding: 0; margin: 0">
+                <legend>Allow adaptations?</legend>
+                <label><input type="radio" name="b" value="y" /> Yes</label
+                ><label><input type="radio" name="b" value="sa" /> Yes, share-alike</label
+                ><label><input type="radio" name="b" value="no" /> No</label>
+              </fieldset>
+              <div class="card" style="background: #e6f6ec; border-color: #2bae5f">
+                <p class="m" style="color: #146b3a">Suggested license</p>
+                <p><b id="lic">Answer both questions</b></p>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; justify-content: space-between">
+            <button type="button" id="bk" class="btn o" disabled>Back</button
+            ><button type="button" id="nx" class="btn">Next step</button>
+          </div>
+        </div>
+      </section>
+      <section class="sec bl">
+        <div class="w col" style="gap: 16px">
+          <h2>The OER Interactive Toolkit</h2>
+          <details class="card" open="">
+            <summary style="font-weight: 600; cursor: pointer">Copyright basics</summary>
+            <div style="margin-top: 12px">
+              <p class="m" style="margin: 0 0 8px">
+                Copyright protects original creative work automatically the moment it is created. By
+                default, nobody else may copy, share or change it without permission. Open licensing
+                is how a creator gives that permission in advance.
+              </p>
+              <h4
+                style="
+                  margin: 16px 0 4px;
+                  font:
+                    700 15px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                "
+              >
+                Common Creative Commons terms
+              </h4>
+              <ul class="m" style="margin: 0 0 8px; padding-left: 20px">
+                <li><b>BY</b>: anyone may reuse the work if they credit the creator.</li>
+                <li><b>SA (share-alike)</b>: adaptations must use the same license.</li>
+                <li><b>NC (non-commercial)</b>: no commercial use.</li>
+                <li><b>ND (no derivatives)</b>: share it unchanged only.</li>
+                <li><b>Public domain</b>: no copyright restrictions apply.</li>
+              </ul>
+              <h4
+                style="
+                  margin: 16px 0 4px;
+                  font:
+                    700 15px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                "
+              >
+                Give good credit
+              </h4>
+              <p class="m" style="margin: 0 0 8px">
+                A complete credit names the <b>title</b>, the <b>author</b>, the
+                <b>source link</b> and the <b>license</b>. Keep it near the material you reuse.
+              </p>
+              <p class="m" style="margin: 0 0 8px">
+                Not sure what you can do with something? If it has no license, treat it as fully
+                protected and ask the owner.
+              </p>
+            </div>
+          </details>
+          <details class="card">
+            <summary style="font-weight: 600; cursor: pointer">Fair use parameters</summary>
+            <div style="margin-top: 12px">
+              <p class="m" style="margin: 0 0 8px">
+                Fair use is a United States legal idea that lets people use small parts of protected
+                works without permission for purposes such as teaching, commentary and criticism. It
+                is decided case by case, and no amount or percentage is automatically safe.
+              </p>
+              <h4
+                style="
+                  margin: 16px 0 4px;
+                  font:
+                    700 15px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                "
+              >
+                The four factors courts weigh
+              </h4>
+              <ul class="m" style="margin: 0 0 8px; padding-left: 20px">
+                <li><b>Purpose</b>: nonprofit teaching and transformation of the work help.</li>
+                <li>
+                  <b>Nature</b>: using factual works is safer than using highly creative ones.
+                </li>
+                <li><b>Amount</b>: use only what you need, not the heart of the work.</li>
+                <li>
+                  <b>Market effect</b>: your use should not replace buying or licensing the
+                  original.
+                </li>
+              </ul>
+              <h4
+                style="
+                  margin: 16px 0 4px;
+                  font:
+                    700 15px Montserrat,
+                    sans-serif;
+                  color: #0b4f8a;
+                "
+              >
+                Why it matters for open resources
+              </h4>
+              <p class="m" style="margin: 0 0 8px">
+                Material used under fair use does not travel with the resource. Other people who
+                reuse it may not have the same protection, so open resources should prefer openly
+                licensed or original material. Other countries have different rules, often called
+                fair dealing.
+              </p>
+              <p class="m" style="margin: 0 0 8px">
+                This is general information, not legal advice. When in doubt, choose openly licensed
+                material or ask for permission.
+              </p>
+            </div>
+          </details>
+          <details class="card">
+            <summary style="font-weight: 600; cursor: pointer">
+              Adapting external works legally
+            </summary>
+            <div style="margin-top: 12px">
+              <p class="m" style="margin: 0 0 8px">
+                You can build on someone else’s work legally when its license allows it. Follow
+                these steps.
+              </p>
+              <ol class="m" style="margin: 0 0 8px; padding-left: 20px">
+                <li><b>Find the license.</b> Look for it on the source page or in the file.</li>
+                <li>
+                  <b>Check that adaptations are allowed.</b> A no-derivatives (ND) license means you
+                  may not change the work.
+                </li>
+                <li>
+                  <b>Check the use.</b> A non-commercial (NC) license rules out selling or
+                  commercial products.
+                </li>
+                <li>
+                  <b>Credit the creator and mark changes.</b> Name title, author, source and
+                  license, and say what you changed, for example “translated and shortened”.
+                </li>
+                <li>
+                  <b>Match the license.</b> With share-alike (SA), publish your adaptation under the
+                  same license. Mixing incompatible licenses is not allowed.
+                </li>
+                <li>
+                  <b>Keep a record.</b> Save the link, date and license text in case the source
+                  changes.
+                </li>
+              </ol>
+              <p class="m" style="margin: 0 0 8px">
+                No license? Ask the owner in writing. A short note stating what you want to adapt
+                and how you will use it is enough to start.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+    <footer style="background: #08365f; color: #fff; padding: 40px 0">
+      <div
+        class="w"
+        style="
+          display: flex;
+          justify-content: space-between;
+          gap: 32px;
+          flex-wrap: wrap;
+          font-size: 14px;
+        "
+      >
+        <p style="max-width: 520px">
+          © [2026] LEAF Libraries. Content licensed under Creative Commons BY 4.0 unless marked
+          otherwise.
+        </p>
+        <p style="display: flex; gap: 20px; flex-wrap: wrap">
+          <a class="lg" style="color: #fff" href="#">Privacy Policy</a
+          ><a class="lg" style="color: #fff" href="#">Terms of Service</a
+          ><a class="lg" style="color: #fff" href="#">Accessibility (WCAG 2.1 AA)</a>
+        </p>
+      </div>
+    </footer>
+    <dialog id="md">
+      <h3 id="mt"></h3>
+      <div id="mb"></div>
+      <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+    <div id="ts" role="status" aria-live="polite"></div>
+    <script>
+      const $ = (s, r = document) => r.querySelector(s),
+        $$ = (s, r = document) => [...r.querySelectorAll(s)],
+        esc = (s) =>
+          s.replace(
+            /[&<>"]/g,
+            (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
+          );
+      const ls = (k, v) => {
+        try {
+          return v === undefined
+            ? localStorage.getItem(k)
+            : v === null
+              ? localStorage.removeItem(k)
+              : localStorage.setItem(k, v);
+        } catch (e) {}
+      };
+      function modal(t, h) {
+        $("#mt").textContent = t;
+        $("#mb").innerHTML = h;
+        $("#md").showModal();
+      }
+      function toast(m) {
+        const t = $("#ts");
+        t.textContent = m;
+        t.classList.add("on");
+        clearTimeout(toast.i);
+        toast.i = setTimeout(() => t.classList.remove("on"), 2600);
+      }
+      (function () {
+        const f = location.pathname.split("/").pop() || "index.html",
+          a = new URLSearchParams(location.search).get("aud") || "";
+        const k =
+          f === "index.html"
+            ? "home"
+            : f.startsWith("resource-")
+              ? "repo"
+              : f === "contributor-hub.html"
+                ? "hub"
+                : f === "about-impact.html"
+                  ? "about"
+                  : a === "K-5,6-8,9-12"
+                    ? "k12"
+                    : a === "Adult Education"
+                      ? "adult"
+                      : "repo";
+        const l = $(".nav [data-k=" + k + "]");
+        l.classList.add("on");
+        l.setAttribute("aria-current", "page");
+        const si = $("#si");
+        function upd() {
+          const u = ls("u");
+          si.textContent = u ? "Sign out (" + u.split("@")[0] + ")" : "Sign In / Register";
+        }
+        upd();
+        si.onclick = () => {
+          if (ls("u")) {
+            ls("u", null);
+            upd();
+            toast("Signed out");
+          } else
+            modal(
+              "Sign in or register",
+              '<form id="sif" class="col"><label for="em">Email</label><input id="em" type="email" class="in" required><label for="pw">Password</label><input id="pw" type="password" class="in" required minlength="6"><button class="btn">Continue</button></form>',
+            );
+        };
+        document.addEventListener("submit", (e) => {
+          if (e.target.id === "sif") {
+            e.preventDefault();
+            ls("u", $("#em").value);
+            $("#md").close();
+            upd();
+            toast("Signed in");
+          }
+        });
+        $$(".lg").forEach(
+          (a) =>
+            (a.onclick = (e) => {
+              e.preventDefault();
+              modal(a.textContent, LEGAL[a.textContent]);
+            }),
+        );
+      })();
+      const LEGAL = {
+        "Privacy Policy":
+          '<p class="m" style="margin:0 0 8px"><b>Effective [date].</b> LEAF Libraries (\u201cwe\u201d, \u201cus\u201d) hosts free, openly licensed learning materials. This policy explains what we collect, why, and the choices you have.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Information we collect</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li><b>Account details</b> you give us, such as your name, email address and role.</li><li><b>Content you contribute</b>, including files, descriptions, reviews and remixes.</li><li><b>Usage data</b>, such as pages viewed, searches and downloads, and basic device and browser information.</li><li><b>Cookies and local storage</b> that keep you signed in and remember choices like saved resources.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">How we use it</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>To run the site, show search results and let you save, download and remix resources.</li><li>To review contributions and keep the library safe and accurate.</li><li>To understand which materials help educators so we can improve the site.</li><li>To contact you about your account or about changes to our policies.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Sharing</h4><p class="m" style="margin:0 0 8px">We do not sell your personal information. We share it only with service providers who help us run the site under written agreements, when the law requires it, or to protect the safety of our community. Anything you publish as a contribution is public and carries the open license you chose.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Retention and security</h4><p class="m" style="margin:0 0 8px">We keep account data while your account is active and delete or anonymize it within a reasonable period afterward. We use industry-standard safeguards, but no online service can promise perfect security.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Your choices</h4><p class="m" style="margin:0 0 8px">You can ask to see, correct, export or delete your personal information at any time, and you can unsubscribe from emails. Openly licensed content you already shared may remain available under its license.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Children</h4><p class="m" style="margin:0 0 8px">Accounts are intended for educators, adult learners and contributors. We do not knowingly create accounts for children under 13. Resources for K-12 learners are meant to be used with the guidance of a teacher or parent.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Changes and contact</h4><p class="m" style="margin:0 0 8px">We will post updates here and change the effective date. Questions? Write to [privacy contact email].</p>',
+        "Terms of Service":
+          '<p class="m" style="margin:0 0 8px"><b>Effective [date].</b> By using LEAF Libraries you agree to these terms. If you do not agree, please do not use the site.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">1. Accounts</h4><p class="m" style="margin:0 0 8px">Give accurate information, keep your password private, and tell us if you think your account was misused. You are responsible for activity under your account.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">2. Using resources</h4><p class="m" style="margin:0 0 8px">Every resource shows its license, such as CC-BY or CC-BY-SA. You may use, share and adapt it only as that license allows, and you must give the credit the license requires.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">3. Contributing</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>You keep the copyright in what you create.</li><li>You choose an open license in the licensing wizard and grant everyone the rights that license describes.</li><li>You promise that you own the work or have permission to share it, and that it does not infringe anyone\u2019s rights or include private information.</li><li>Contributions go through editorial review and may be edited, labeled, declined or removed.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">4. Acceptable use</h4><p class="m" style="margin:0 0 8px">Do not upload harmful, hateful, deceptive or unlawful material, attempt to break or overload the site, scrape it in ways that disrupt service, or misrepresent who you are or who made a resource.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">5. Takedowns</h4><p class="m" style="margin:0 0 8px">If you believe a resource infringes your rights, contact us at [copyright contact email] with the link and details. We will review it promptly and may remove content while we do.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">6. No warranty and liability</h4><p class="m" style="margin:0 0 8px">Resources are provided \u201cas is\u201d. Contributors are volunteers, so we cannot guarantee accuracy, suitability or availability. To the extent the law allows, LEAF Libraries is not liable for losses from using the site.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">7. Ending and changes</h4><p class="m" style="margin:0 0 8px">You may close your account at any time, and we may suspend accounts that break these terms. We may update the terms and will post the new effective date. These terms are governed by the laws of [jurisdiction].</p>',
+        "Accessibility (WCAG 2.1 AA)":
+          '<p class="m" style="margin:0 0 8px">LEAF Libraries is built so that every learner and educator can use it. Our goal is to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">What we do</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>Pages use clear headings and landmarks so screen readers can move around quickly.</li><li>Everything works with a keyboard, with a visible focus outline on links, buttons and fields.</li><li>Form fields have labels, and icons-only buttons have text names.</li><li>Text and controls use strong color contrast, and information is never shown by color alone.</li><li>Pages adapt to phones and tablets and work when text is enlarged.</li><li>Images carry text descriptions, and decorative images are hidden from assistive technology.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">For contributors</h4><p class="m" style="margin:0 0 8px">Accessible resources help more learners. We encourage contributors to add headings, image descriptions, captions for video and readable file formats, and reviewers check for these during vetting.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Known limits</h4><p class="m" style="margin:0 0 8px">Some older or third-party resources may not yet meet every guideline. We are fixing these over time and will note them on the resource when we know.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Tell us</h4><p class="m" style="margin:0 0 8px">If something is hard to use, write to [accessibility contact email] with the page and what happened. We aim to reply within a few business days and offer an alternative format when we can.</p>',
+      };
+      let s = 0;
+      const sc = $$(".sc"),
+        st = $$(".stp"),
+        nx = $("#nx"),
+        bk = $("#bk");
+      function go(i, x) {
+        s = i;
+        sc.forEach((e, j) => e.classList.toggle("on", j === i));
+        st.forEach((b, j) => b.classList.toggle("on", j === i));
+        bk.disabled = i === 0;
+        nx.textContent = i === 2 ? "Submit resource" : "Next step";
+        if (x) sc[i].scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      st.forEach((b, i) => (b.onclick = () => go(i, 1)));
+      bk.onclick = () => go(s - 1, 1);
+      nx.onclick = () => {
+        if (s < 2) return go(s + 1, 1);
+        if (!$("#t").value.trim()) {
+          go(1, 1);
+          $("#t").focus();
+          toast("Add a title first");
+          return;
+        }
+        modal(
+          "Resource submitted",
+          '<p class="m">Thank you! Your resource is now in the editorial review queue.</p>',
+        );
+      };
+      const fi = $("#fi"),
+        fl = $("#fl"),
+        dz = $("#dz"),
+        add = (l) =>
+          [...l].forEach((f) => {
+            const li = document.createElement("li");
+            li.textContent = f.name;
+            fl.appendChild(li);
+          });
+      $("#bf").onclick = () => fi.click();
+      fi.onchange = () => add(fi.files);
+      dz.ondragover = (e) => e.preventDefault();
+      dz.ondrop = (e) => {
+        e.preventDefault();
+        add(e.dataTransfer.files);
+      };
+      $$("input[type=radio]").forEach(
+        (r) =>
+          (r.onchange = () => {
+            const a = $("input[name=a]:checked"),
+              b = $("input[name=b]:checked");
+            $("#lic").textContent =
+              !a || !b
+                ? "Answer both questions"
+                : "CC-BY" +
+                  (a.value == "no" ? "-NC" : "") +
+                  (b.value == "sa" ? "-SA" : b.value == "no" ? "-ND" : "");
+          }),
+      );
+    </script>
+  </body>
+</html>
