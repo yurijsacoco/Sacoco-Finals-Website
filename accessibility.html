@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accessibility (WCAG 2.1 AA) – LEAF Libraries</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hd">
+      <div class="w top">
+        <div style="display: flex; align-items: center; gap: 12px">
+          <a
+            href="index.html"
+            aria-label="LEAF Libraries home (logo mark)"
+            style="display: block; flex: none; line-height: 0"
+            ><img
+              src="assets/logo-mark.jpg"
+              alt=""
+              width="96"
+              height="53"
+              style="
+                flex: none;
+                width: 70px;
+                height: 47px;
+                object-fit: cover;
+                object-position: 48.2759% 49.6897%;
+                object-view-box: inset(17.1548% 26.7857% 17.369% 25%);
+              " /></a
+          ><a
+            href="index.html"
+            aria-label="LEAF Libraries home (wordmark)"
+            style="display: block; flex: none; line-height: 0"
+            ><div style="flex: none; contain: layout; overflow: hidden; width: 253px; height: 50px">
+              <img
+                src="assets/logo-wordmark.jpg"
+                alt="LEAF Libraries"
+                style="
+                  position: absolute;
+                  width: 146.98%;
+                  height: 146.98%;
+                  left: -23.6737%;
+                  top: -35.1876%;
+                  max-width: none;
+                  max-height: none;
+                  object-fit: cover;
+                  object-position: 50.391% 74.899%;
+                "
+              /></div
+          ></a>
+        </div>
+        <span class="sp"></span
+        ><label class="m" style="display: flex; gap: 6px; align-items: center"
+          >Language<select class="in" style="padding: 8px">
+            <option>English</option>
+          </select></label
+        ><button class="btn" id="si">Sign In / Register</button>
+      </div>
+      <div class="nb">
+        <nav class="w nav" aria-label="Main">
+          <a data-k="home" href="index.html">Home</a
+          ><a data-k="k12" href="oer-repository.html?aud=K-5,6-8,9-12">K-12 Vault</a
+          ><a data-k="adult" href="oer-repository.html?aud=Adult%20Education"
+            >Adult Literacy Portal</a
+          ><a data-k="repo" href="oer-repository.html">OER Repository</a
+          ><a data-k="videos" href="videos.html">Videos</a
+          ><a data-k="hub" href="contributor-hub.html">Contributor Hub</a
+          ><a data-k="about" href="about-impact.html">About &amp; Impact</a>
+        </nav>
+      </div>
+    </header>
+    <div class="pg">
+      <div class="w" style="padding-top: 24px; padding-bottom: 56px; max-width: 860px">
+        <nav aria-label="Breadcrumb" class="m" style="margin-bottom: 16px">
+          <a href="index.html">Home</a> › Accessibility (WCAG 2.1 AA)
+        </nav>
+        <h1>Accessibility (WCAG 2.1 AA)</h1>
+        <p class="m" style="margin: 0 0 8px">
+          LEAF Libraries is built so that every learner and educator can use it. Our goal is to meet
+          the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA.
+        </p>
+        <h4
+          style="
+            margin: 16px 0 4px;
+            font:
+              700 15px Montserrat,
+              sans-serif;
+            color: #0b4f8a;
+          "
+        >
+          What we do
+        </h4>
+        <ul class="m" style="margin: 0 0 8px; padding-left: 20px">
+          <li>Pages use clear headings and landmarks so screen readers can move around quickly.</li>
+          <li>
+            Everything works with a keyboard, with a visible focus outline on links, buttons and
+            fields.
+          </li>
+          <li>Form fields have labels, and icons-only buttons have text names.</li>
+          <li>
+            Text and controls use strong color contrast, and information is never shown by color
+            alone.
+          </li>
+          <li>Pages adapt to phones and tablets and work when text is enlarged.</li>
+          <li>
+            Images carry text descriptions, and decorative images are hidden from assistive
+            technology.
+          </li>
+        </ul>
+        <h4
+          style="
+            margin: 16px 0 4px;
+            font:
+              700 15px Montserrat,
+              sans-serif;
+            color: #0b4f8a;
+          "
+        >
+          For contributors
+        </h4>
+        <p class="m" style="margin: 0 0 8px">
+          Accessible resources help more learners. We encourage contributors to add headings, image
+          descriptions, captions for video and readable file formats, and reviewers check for these
+          during vetting.
+        </p>
+        <h4
+          style="
+            margin: 16px 0 4px;
+            font:
+              700 15px Montserrat,
+              sans-serif;
+            color: #0b4f8a;
+          "
+        >
+          Known limits
+        </h4>
+        <p class="m" style="margin: 0 0 8px">
+          Some older or third-party resources may not yet meet every guideline. We are fixing these
+          over time and will note them on the resource when we know.
+        </p>
+        <h4
+          style="
+            margin: 16px 0 4px;
+            font:
+              700 15px Montserrat,
+              sans-serif;
+            color: #0b4f8a;
+          "
+        >
+          Tell us
+        </h4>
+        <p class="m" style="margin: 0 0 8px">
+          If something is hard to use, write to [accessibility contact email] with the page and what
+          happened. We aim to reply within a few business days and offer an alternative format when
+          we can.
+        </p>
+        <p class="m" style="margin: 0 0 8px">
+          Read the standard:
+          <a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener"
+            >WCAG overview at W3C ↗</a
+          >
+        </p>
+      </div>
+    </div>
+    <footer style="background: #08365f; color: #fff; padding: 40px 0">
+      <div
+        class="w"
+        style="
+          display: flex;
+          justify-content: space-between;
+          gap: 32px;
+          flex-wrap: wrap;
+          font-size: 14px;
+        "
+      >
+        <p style="max-width: 520px">
+          © [2026] LEAF Libraries. Content licensed under Creative Commons BY 4.0 unless marked
+          otherwise.
+        </p>
+        <nav
+          aria-label="Footer"
+          style="display: flex; gap: 12px 20px; flex-wrap: wrap; max-width: 560px"
+        >
+          <a style="color: #fff" href="privacy.html">Privacy Policy</a
+          ><a style="color: #fff" href="terms.html">Terms of Service</a
+          ><a style="color: #fff" href="accessibility.html">Accessibility (WCAG 2.1 AA)</a
+          ><a style="color: #fff" href="videos.html">Videos</a
+          ><a
+            style="color: #fff"
+            href="https://creativecommons.org/share-your-work/cclicenses/"
+            target="_blank"
+            rel="noopener"
+            >Creative Commons licenses ↗</a
+          ><a
+            style="color: #fff"
+            href="https://www.copyright.gov/fair-use/"
+            target="_blank"
+            rel="noopener"
+            >Fair use (U.S. Copyright Office) ↗</a
+          ><a
+            style="color: #fff"
+            href="https://www.w3.org/WAI/standards-guidelines/wcag/"
+            target="_blank"
+            rel="noopener"
+            >WCAG 2.1 ↗</a
+          >
+        </nav>
+      </div>
+    </footer>
+    <dialog id="md">
+      <h3 id="mt"></h3>
+      <div id="mb"></div>
+      <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+    <div id="ts" role="status" aria-live="polite"></div>
+    <script>
+      const $ = (s, r = document) => r.querySelector(s),
+        $$ = (s, r = document) => [...r.querySelectorAll(s)],
+        esc = (s) =>
+          s.replace(
+            /[&<>"]/g,
+            (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
+          );
+      const ls = (k, v) => {
+        try {
+          return v === undefined
+            ? localStorage.getItem(k)
+            : v === null
+              ? localStorage.removeItem(k)
+              : localStorage.setItem(k, v);
+        } catch (e) {}
+      };
+      function modal(t, h) {
+        $("#mt").textContent = t;
+        $("#mb").innerHTML = h;
+        $("#md").showModal();
+      }
+      function toast(m) {
+        const t = $("#ts");
+        t.textContent = m;
+        t.classList.add("on");
+        clearTimeout(toast.i);
+        toast.i = setTimeout(() => t.classList.remove("on"), 2600);
+      }
+      if (getComputedStyle(document.body).display !== "flex")
+        document.body.insertAdjacentHTML(
+          "afterbegin",
+          '<div style="background:#fff3cd;color:#664d03;padding:12px 16px;font:14px Arial">Some site files are missing. Extract the whole leaf-libraries.zip and open index.html from that folder so styles, images and links work.</div>',
+        );
+      (function () {
+        const f = location.pathname.split("/").pop() || "index.html",
+          a = new URLSearchParams(location.search).get("aud") || "";
+        const k = ["privacy.html", "terms.html", "accessibility.html"].includes(f)
+          ? ""
+          : f === "index.html"
+            ? "home"
+            : f === "videos.html"
+              ? "videos"
+              : f.startsWith("resource-")
+                ? "repo"
+                : f === "contributor-hub.html"
+                  ? "hub"
+                  : f === "about-impact.html"
+                    ? "about"
+                    : a === "K-5,6-8,9-12"
+                      ? "k12"
+                      : a === "Adult Education"
+                        ? "adult"
+                        : "repo";
+        const l = $('.nav [data-k="' + k + '"]');
+        if (l) {
+          l.classList.add("on");
+          l.setAttribute("aria-current", "page");
+        }
+        const si = $("#si");
+        function upd() {
+          const u = ls("u");
+          si.textContent = u ? "Sign out (" + u.split("@")[0] + ")" : "Sign In / Register";
+        }
+        upd();
+        si.onclick = () => {
+          if (ls("u")) {
+            ls("u", null);
+            upd();
+            toast("Signed out");
+          } else
+            modal(
+              "Sign in or register",
+              '<form id="sif" class="col"><label for="em">Email</label><input id="em" type="email" class="in" required><label for="pw">Password</label><input id="pw" type="password" class="in" required minlength="6"><button class="btn">Continue</button></form>',
+            );
+        };
+        document.addEventListener("submit", (e) => {
+          if (e.target.id === "sif") {
+            e.preventDefault();
+            ls("u", $("#em").value);
+            $("#md").close();
+            upd();
+            toast("Signed in");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

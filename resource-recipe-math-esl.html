@@ -67,6 +67,7 @@
           ><a data-k="adult" href="oer-repository.html?aud=Adult%20Education"
             >Adult Literacy Portal</a
           ><a data-k="repo" href="oer-repository.html">OER Repository</a
+          ><a data-k="videos" href="videos.html">Videos</a
           ><a data-k="hub" href="contributor-hub.html">Contributor Hub</a
           ><a data-k="about" href="about-impact.html">About &amp; Impact</a>
         </nav>
@@ -249,6 +250,25 @@
           </div>
         </div>
       </section>
+      <section class="sec">
+        <div class="w col" style="gap: 16px">
+          <h2>Video: how to remix a resource</h2>
+          <p class="m">
+            Open it, check the license, edit your copy, credit the author and share it back.
+          </p>
+          <video
+            controls
+            preload="metadata"
+            poster="videos/how-to-remix.jpg"
+            style="width: 100%; max-width: 800px; border-radius: 12px; background: #000"
+          >
+            <source src="videos/how-to-remix.mp4" type="video/mp4" />
+            <track kind="captions" src="videos/how-to-remix.vtt" srclang="en" label="English" />
+            Your browser does not support video.
+          </video>
+          <p class="m">0:16 · Captions available · <a href="videos.html">More videos →</a></p>
+        </div>
+      </section>
     </div>
     <footer style="background: #08365f; color: #fff; padding: 40px 0">
       <div
@@ -265,11 +285,34 @@
           © [2026] LEAF Libraries. Content licensed under Creative Commons BY 4.0 unless marked
           otherwise.
         </p>
-        <p style="display: flex; gap: 20px; flex-wrap: wrap">
-          <a class="lg" style="color: #fff" href="#">Privacy Policy</a
-          ><a class="lg" style="color: #fff" href="#">Terms of Service</a
-          ><a class="lg" style="color: #fff" href="#">Accessibility (WCAG 2.1 AA)</a>
-        </p>
+        <nav
+          aria-label="Footer"
+          style="display: flex; gap: 12px 20px; flex-wrap: wrap; max-width: 560px"
+        >
+          <a style="color: #fff" href="privacy.html">Privacy Policy</a
+          ><a style="color: #fff" href="terms.html">Terms of Service</a
+          ><a style="color: #fff" href="accessibility.html">Accessibility (WCAG 2.1 AA)</a
+          ><a style="color: #fff" href="videos.html">Videos</a
+          ><a
+            style="color: #fff"
+            href="https://creativecommons.org/share-your-work/cclicenses/"
+            target="_blank"
+            rel="noopener"
+            >Creative Commons licenses ↗</a
+          ><a
+            style="color: #fff"
+            href="https://www.copyright.gov/fair-use/"
+            target="_blank"
+            rel="noopener"
+            >Fair use (U.S. Copyright Office) ↗</a
+          ><a
+            style="color: #fff"
+            href="https://www.w3.org/WAI/standards-guidelines/wcag/"
+            target="_blank"
+            rel="noopener"
+            >WCAG 2.1 ↗</a
+          >
+        </nav>
       </div>
     </footer>
     <dialog id="md">
@@ -307,26 +350,36 @@
         clearTimeout(toast.i);
         toast.i = setTimeout(() => t.classList.remove("on"), 2600);
       }
+      if (getComputedStyle(document.body).display !== "flex")
+        document.body.insertAdjacentHTML(
+          "afterbegin",
+          '<div style="background:#fff3cd;color:#664d03;padding:12px 16px;font:14px Arial">Some site files are missing. Extract the whole leaf-libraries.zip and open index.html from that folder so styles, images and links work.</div>',
+        );
       (function () {
         const f = location.pathname.split("/").pop() || "index.html",
           a = new URLSearchParams(location.search).get("aud") || "";
-        const k =
-          f === "index.html"
+        const k = ["privacy.html", "terms.html", "accessibility.html"].includes(f)
+          ? ""
+          : f === "index.html"
             ? "home"
-            : f.startsWith("resource-")
-              ? "repo"
-              : f === "contributor-hub.html"
-                ? "hub"
-                : f === "about-impact.html"
-                  ? "about"
-                  : a === "K-5,6-8,9-12"
-                    ? "k12"
-                    : a === "Adult Education"
-                      ? "adult"
-                      : "repo";
-        const l = $(".nav [data-k=" + k + "]");
-        l.classList.add("on");
-        l.setAttribute("aria-current", "page");
+            : f === "videos.html"
+              ? "videos"
+              : f.startsWith("resource-")
+                ? "repo"
+                : f === "contributor-hub.html"
+                  ? "hub"
+                  : f === "about-impact.html"
+                    ? "about"
+                    : a === "K-5,6-8,9-12"
+                      ? "k12"
+                      : a === "Adult Education"
+                        ? "adult"
+                        : "repo";
+        const l = $('.nav [data-k="' + k + '"]');
+        if (l) {
+          l.classList.add("on");
+          l.setAttribute("aria-current", "page");
+        }
         const si = $("#si");
         function upd() {
           const u = ls("u");
@@ -353,22 +406,7 @@
             toast("Signed in");
           }
         });
-        $$(".lg").forEach(
-          (a) =>
-            (a.onclick = (e) => {
-              e.preventDefault();
-              modal(a.textContent, LEGAL[a.textContent]);
-            }),
-        );
       })();
-      const LEGAL = {
-        "Privacy Policy":
-          '<p class="m" style="margin:0 0 8px"><b>Effective [date].</b> LEAF Libraries (\u201cwe\u201d, \u201cus\u201d) hosts free, openly licensed learning materials. This policy explains what we collect, why, and the choices you have.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Information we collect</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li><b>Account details</b> you give us, such as your name, email address and role.</li><li><b>Content you contribute</b>, including files, descriptions, reviews and remixes.</li><li><b>Usage data</b>, such as pages viewed, searches and downloads, and basic device and browser information.</li><li><b>Cookies and local storage</b> that keep you signed in and remember choices like saved resources.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">How we use it</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>To run the site, show search results and let you save, download and remix resources.</li><li>To review contributions and keep the library safe and accurate.</li><li>To understand which materials help educators so we can improve the site.</li><li>To contact you about your account or about changes to our policies.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Sharing</h4><p class="m" style="margin:0 0 8px">We do not sell your personal information. We share it only with service providers who help us run the site under written agreements, when the law requires it, or to protect the safety of our community. Anything you publish as a contribution is public and carries the open license you chose.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Retention and security</h4><p class="m" style="margin:0 0 8px">We keep account data while your account is active and delete or anonymize it within a reasonable period afterward. We use industry-standard safeguards, but no online service can promise perfect security.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Your choices</h4><p class="m" style="margin:0 0 8px">You can ask to see, correct, export or delete your personal information at any time, and you can unsubscribe from emails. Openly licensed content you already shared may remain available under its license.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Children</h4><p class="m" style="margin:0 0 8px">Accounts are intended for educators, adult learners and contributors. We do not knowingly create accounts for children under 13. Resources for K-12 learners are meant to be used with the guidance of a teacher or parent.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Changes and contact</h4><p class="m" style="margin:0 0 8px">We will post updates here and change the effective date. Questions? Write to [privacy contact email].</p>',
-        "Terms of Service":
-          '<p class="m" style="margin:0 0 8px"><b>Effective [date].</b> By using LEAF Libraries you agree to these terms. If you do not agree, please do not use the site.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">1. Accounts</h4><p class="m" style="margin:0 0 8px">Give accurate information, keep your password private, and tell us if you think your account was misused. You are responsible for activity under your account.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">2. Using resources</h4><p class="m" style="margin:0 0 8px">Every resource shows its license, such as CC-BY or CC-BY-SA. You may use, share and adapt it only as that license allows, and you must give the credit the license requires.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">3. Contributing</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>You keep the copyright in what you create.</li><li>You choose an open license in the licensing wizard and grant everyone the rights that license describes.</li><li>You promise that you own the work or have permission to share it, and that it does not infringe anyone\u2019s rights or include private information.</li><li>Contributions go through editorial review and may be edited, labeled, declined or removed.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">4. Acceptable use</h4><p class="m" style="margin:0 0 8px">Do not upload harmful, hateful, deceptive or unlawful material, attempt to break or overload the site, scrape it in ways that disrupt service, or misrepresent who you are or who made a resource.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">5. Takedowns</h4><p class="m" style="margin:0 0 8px">If you believe a resource infringes your rights, contact us at [copyright contact email] with the link and details. We will review it promptly and may remove content while we do.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">6. No warranty and liability</h4><p class="m" style="margin:0 0 8px">Resources are provided \u201cas is\u201d. Contributors are volunteers, so we cannot guarantee accuracy, suitability or availability. To the extent the law allows, LEAF Libraries is not liable for losses from using the site.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">7. Ending and changes</h4><p class="m" style="margin:0 0 8px">You may close your account at any time, and we may suspend accounts that break these terms. We may update the terms and will post the new effective date. These terms are governed by the laws of [jurisdiction].</p>',
-        "Accessibility (WCAG 2.1 AA)":
-          '<p class="m" style="margin:0 0 8px">LEAF Libraries is built so that every learner and educator can use it. Our goal is to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">What we do</h4><ul class="m" style="margin:0 0 8px;padding-left:20px"><li>Pages use clear headings and landmarks so screen readers can move around quickly.</li><li>Everything works with a keyboard, with a visible focus outline on links, buttons and fields.</li><li>Form fields have labels, and icons-only buttons have text names.</li><li>Text and controls use strong color contrast, and information is never shown by color alone.</li><li>Pages adapt to phones and tablets and work when text is enlarged.</li><li>Images carry text descriptions, and decorative images are hidden from assistive technology.</li></ul><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">For contributors</h4><p class="m" style="margin:0 0 8px">Accessible resources help more learners. We encourage contributors to add headings, image descriptions, captions for video and readable file formats, and reviewers check for these during vetting.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Known limits</h4><p class="m" style="margin:0 0 8px">Some older or third-party resources may not yet meet every guideline. We are fixing these over time and will note them on the resource when we know.</p><h4 style="margin:16px 0 4px;font:700 15px Montserrat,sans-serif;color:#0B4F8A">Tell us</h4><p class="m" style="margin:0 0 8px">If something is hard to use, write to [accessibility contact email] with the page and what happened. We aim to reply within a few business days and offer an alternative format when we can.</p>',
-      };
       const T = "Recipe Math: ESL Edition";
       $$(".tb").forEach(
         (b) =>
